@@ -31,4 +31,4 @@
 <br><br><br><br><br><br><br><br><br><br>
 
 ## **Fun Facts** :
-**<!-- START FACT -->Adolf Hitler was a vegetarian, and had only ONE testicle.<!-- END FACT -->**
+**<!-- START FACT -->Canadian researchers have found that Einstein's brain was 15% wider than normal.<!-- END FACT -->**
