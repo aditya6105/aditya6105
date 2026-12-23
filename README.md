@@ -31,4 +31,4 @@
 <br><br><br><br><br><br><br><br><br><br>
 
 ## **Fun Facts** :
-**<!-- START FACT -->"Rhythm" is the longest English word without a vowel.<!-- END FACT -->**
+**<!-- START FACT -->Bats always turn left when exiting a cave.<!-- END FACT -->**
