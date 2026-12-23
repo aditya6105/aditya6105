@@ -31,4 +31,4 @@
 <br><br><br><br><br><br><br><br><br><br>
 
 ## **Fun Facts** :
-**<!-- START FACT -->The volume of the earth's moon is the same as the volume of the Pacific Ocean. <!-- END FACT -->**
+**<!-- START FACT -->"Rhythm" is the longest English word without a vowel.<!-- END FACT -->**
